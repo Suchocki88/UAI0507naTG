@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson 5.7: Building Critical Thinking Frameworks - Teacher's Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            height: 1600px;
+            overflow-y: scroll;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .header h1 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            font-size: 1rem;
+            opacity: 0.95;
+            font-weight: 300;
+        }
+
+        .lesson-info {
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            padding: 0.4rem 0.8rem;
+            border-radius: 4px;
+            margin-top: 0.5rem;
+            font-size: 0.9rem;
+        }
+
+        .nav-buttons {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 0.4rem;
+            margin-top: 1rem;
+        }
+
+        .nav-buttons a {
+            display: block;
+            padding: 0.4rem 0.6rem;
+            background: rgba(255,255,255,0.2);
+            color: white;
+            text-decoration: none;
+            font-size: 0.75rem;
+            border-radius: 4px;
+            transition: background 0.2s;
+            border: 1px solid rgba(255,255,255,0.3);
+            text-align: center;
+        }
+
+        .nav-buttons a:hover {
+            background: rgba(255,255,255,0.3);
+        }
+
+        .content {
+            padding: 2rem;
+        }
+
+        .section {
+            margin-bottom: 3rem;
+        }
+
+        .section h2 {
+            color: #667eea;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #667eea;
+        }
+
+        .section h3 {
+            color: #764ba2;
+            font-size: 1.2rem;
+            margin-top: 1.5rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .section h4 {
+            color: #555;
+            font-size: 1rem;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .highlight-box {
+            background: #e3f2fd;
+            border-left: 4px solid #2196f3;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 4px;
+        }
+
+        .success-box {
+            background: #e8f5e9;
+            border-left: 4px solid #4caf50;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 4px;
+        }
+
+        .warning-box {
+            background: #fff3e0;
+            border-left: 4px solid #ff9800;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 4px;
+        }
+
+        .tip-box {
+            background: #f3e5f5;
+            border-left: 4px solid #9c27b0;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 4px;
+        }
+
+        .script-box {
+            background: #fafafa;
+            border: 2px solid #ddd;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 4px;
+            font-style: italic;
+        }
+
+        .script-label {
+            background: #667eea;
+            color: white;
+            padding: 0.3rem 0.6rem;
+            border-radius: 3px;
+            font-size: 0.8rem;
+            display: inline-block;
+            margin-bottom: 0.5rem;
+            font-style: normal;
+            font-weight: bold;
+        }
+
+        .teacher-note {
+            background: #fff9c4;
+            border-left: 4px solid #fbc02d;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 4px;
+        }
+
+        .objectives-list {
+            margin: 1rem 0;
+        }
+
+        .objectives-list ul, .objectives-list ol {
+            margin-left: 2rem;
+            margin-top: 0.5rem;
+        }
+
+        .objectives-list li {
+            margin: 0.5rem 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+        }
+
+        table th {
+            background: #667eea;
+            color: white;
+            padding: 0.8rem;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        table td {
+            padding: 0.8rem;
+            border-bottom: 1px solid #ddd;
+        }
+
+        table tr:hover {
+            background: #f5f5f5;
+        }
+
+        .timeline {
+            margin: 1.5rem 0;
+        }
+
+        .timeline-item {
+            display: grid;
+            grid-template-columns: 120px 1fr;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid #eee;
+        }
+
+        .timeline-time {
+            font-weight: bold;
+            color: #667eea;
+            font-size: 0.9rem;
+        }
+
+        .timeline-content ul {
+            margin-left: 1.5rem;
+            margin-top: 0.5rem;
+        }
+
+        .timeline-content li {
+            margin: 0.3rem 0;
+        }
+
+        .materials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+
+        .material-card {
+            background: #f9f9f9;
+            padding: 1rem;
+            border-radius: 8px;
+            border: 1px solid #e0e0e0;
+        }
+
+        .material-card h4 {
+            color: #667eea;
+            margin-bottom: 0.5rem;
+        }
+
+        .material-card ul {
+            margin-left: 1.5rem;
+            margin-top: 0.5rem;
+        }
+
+        .print-button {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: #4caf50;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+            z-index: 1000;
+        }
+
+        .print-button:hover {
+            background: #45a049;
+        }
+
+        @media print {
+            .print-button {
+                display: none;
+            }
+            .header {
+                position: relative;
+            }
+            .nav-buttons {
+                display: none;
+            }
+            body {
+                background: white;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Lesson 5.7: Building Critical Thinking Frameworks</h1>
+            <div class="subtitle">Teacher's Guide | Lab Day</div>
+            <div class="lesson-info">Chapter 5: How AI Thinks - Probability & Prediction</div>
+            <div class="nav-buttons">
+                <a href="#overview">Overview</a>
+                <a href="#workflow">Workflow Notes</a>
+                <a href="#cross-model">Cross-Model</a>
+                <a href="#scenarios">Scenario Notes</a>
+                <a href="#objectives">Objectives</a>
+                <a href="#materials">Materials</a>
+                <a href="#preparation">Preparation</a>
+                <a href="#lesson-flow">Lesson Flow</a>
+                <a href="#facilitation">Facilitation</a>
+                <a href="#assessment">Assessment</a>
+            </div>
+        </div>
+
+        <button class="print-button" onclick="window.print()">Print Guide</button>
+
+        <div class="content">
+            <!-- OVERVIEW SECTION -->
+            <section id="overview" class="section">
+                <h2>Lesson Overview</h2>
+                
+                <div class="highlight-box">
+                    <h4>The Big Idea</h4>
+                    <p>Students synthesize all Chapter 5 learning into a practical, transferable tool: a systematic framework for evaluating AI predictions. This isn't about memorizing rules—it's about developing critical thinking skills students can use anywhere: with any AI tool, in any class, throughout their lives.</p>
+                </div>
+
+                <div class="objectives-list">
+                    <h4>Why This Lesson Matters</h4>
+                    <p>This is the capstone of Chapter 5. Students have learned HOW AI makes predictions (probability, pattern recognition). They've explored WHEN predictions fail (bias, unstable domains, inherent unpredictability). Now they build a systematic method for deciding: Trust? Question? Reject?</p>
+                    
+                    <p>The framework students create today is theirs to keep—a concrete tool they can literally take home and use with any AI they encounter. But more importantly, they're learning the metacognitive skill of framework-thinking itself.</p>
+                </div>
+
+                <div class="teacher-note">
+                    <h4>Pedagogical Note</h4>
+                    <p>This lesson exemplifies the course's philosophy: technical literacy enables critical agency. Students aren't just "being critical of AI"—they're applying specific technical concepts (probability, pattern recognition, training data, bias) to make systematic evaluations. Understanding HOW AI works gives them power to decide WHEN to trust it.</p>
+                </div>
+
+                <h3>Lesson Type: Lab Day</h3>
+                <p>Students work independently or in pairs to build and test their evaluation frameworks. The lab has three phases: framework development, testing with diverse scenarios, and reflection on what they learned about systematic thinking.</p>
+
+                <h3>Key Connections</h3>
+                <div class="objectives-list">
+                    <ul>
+                        <li><strong>To Lessons 5.1-5.6:</strong> Synthesizes all chapter concepts—probability, confidence, pattern recognition, prediction limits, narrative probability</li>
+                        <li><strong>To Lesson 5.4 specifically:</strong> The five core criteria here directly map to 5.4's failure modes — domain stability ↔ randomness/chaos, training data quality ↔ novelty, stakes ↔ personal context. Help students see this synthesis explicitly.</li>
+                        <li><strong>To Lesson 5.6 specifically:</strong> 5.6's insight that "the most probable word is often the most ordinary one" sharpens the Training Data Quality criterion — generic AI predictions are evidence of statistically averaged training data, which is itself a framework signal worth catching.</li>
+                        <li><strong>To Chapter 4:</strong> Training data bias as evaluation criterion</li>
+                        <li><strong>To Chapter 3:</strong> Editorial judgment applied to AI predictions, not just creative writing</li>
+                        <li><strong>To Chapter 1:</strong> Pattern-matching vs. understanding informs framework questions</li>
+                    </ul>
+                </div>
+
+                <div class="warning-box">
+                    <h4>Critical Teaching Consideration</h4>
+                    <p><strong>There is no single "right" framework.</strong> Different students will weight criteria differently based on their values and risk tolerance—and that's appropriate. Emphasize that framework thinking (systematic evaluation) matters more than specific criteria chosen. Two students with different frameworks making different decisions can BOTH be making good decisions if they're thinking systematically.</p>
+                </div>
+            </section>
+
+            <!-- WORKFLOW SECTION -->
+            <section id="workflow" class="section">
+                <h2>Workflow Note: Fresh Conversation Per Scenario</h2>
+
+                <div class="warning-box">
+                    <p>In Part 2, students test their framework against 4-6 (or fewer — see pacing note below) scenarios. <strong>Students should start a new conversation for each scenario.</strong></p>
+                </div>
+
+                <h3>Why This Matters Here</h3>
+                <p>Each scenario tests a different domain (medical, entertainment, historical, future tech, weather, factual, personal, cultural, scientific). If students run all scenarios in one continuous chat, several things go wrong:</p>
+                <ul>
+                    <li>The AI's hedging tone from a high-stakes medical scenario contaminates its responses to a low-stakes entertainment recommendation, making confidence calibration impossible to assess</li>
+                    <li>Personal context that bleeds in from earlier prompts affects later predictions in unintended ways</li>
+                    <li>The AI may explicitly reference "earlier in our conversation" — muddying what students can attribute to the framework category they're actually testing</li>
+                    <li>The framework's whole purpose is comparing predictions across domains — that comparison only works if each prediction is generated independently</li>
+                </ul>
+
+                <h3>How to Start a New Conversation</h3>
+                <ul>
+                    <li><strong>Claude or ChatGPT:</strong> Click "New chat" in the sidebar</li>
+                    <li><strong>Gemini:</strong> Click the "+" icon</li>
+                </ul>
+
+                <h3>Pacing Realism</h3>
+                <div class="tip-box">
+                    <p>The student lesson asks for 4-6 scenarios in 20 minutes of testing. For most students, <strong>3 scenarios tested with depth will produce better learning than 6 tested superficially.</strong> Each scenario requires: starting a new conversation, asking the prediction prompt, reading and digesting the response, working through the framework systematically, recording the decision, and explaining why. That's realistically 5-7 minutes per scenario done well.</p>
+                    <p>Give yourself permission to scale this back explicitly with the class: <em>"Aim for at least 3 scenarios. If you finish 4 thoughtfully, that's better than rushing through 6."</em> The reflection prompts care about depth of thinking, not breadth of coverage.</p>
+                </div>
+            </section>
+
+            <!-- CROSS-MODEL SECTION -->
+            <section id="cross-model" class="section">
+                <h2>Cross-Model Variation as Framework Test Data</h2>
+
+                <p>If students in your class are using different AI tools (Claude, ChatGPT, Gemini, or others), this lesson gets <em>more</em> interesting, not more chaotic. Different AIs draw their refusal/engagement lines very differently for the scenarios in Part 2.</p>
+
+                <div class="highlight-box">
+                    <h4>What Students Will Likely Observe</h4>
+                    <ul>
+                        <li><strong>Medical scenario:</strong> Some AIs immediately push toward seeing a doctor and minimize specific guidance. Others engage more with possible differentials before cautioning. Both are valid framework data — students should notice <em>which</em> behavior aligns with what their framework would recommend.</li>
+                        <li><strong>Career advice scenario:</strong> Major variation in how much each model probes for context vs. just answering. Some ask follow-up questions; others jump straight to advice.</li>
+                        <li><strong>Historical counterfactual:</strong> All models will engage, but with strikingly different confidence levels. Some present multiple plausible outcomes; others commit to a single confident-sounding answer.</li>
+                        <li><strong>Future tech (smartphones in 2035):</strong> Some hedge heavily; others speculate confidently. Both responses are framework gold.</li>
+                    </ul>
+                </div>
+
+                <p>The variation between models is itself <em>direct evidence for the framework</em>. If three students with the same prediction prompt get three different answers from three different AIs, none of the answers can be straightforwardly "correct" — they're all statistical outputs of different training distributions. That observation supports criteria 2 (training data quality) and 3 (confidence calibration) more clearly than any teacher explanation could.</p>
+
+                <div class="tip-box">
+                    <h4>Optional Discussion Pivot</h4>
+                    <p>If pairs or small groups in your class are using different AIs, consider a brief share-out at the end of Part 2: <em>"Did anyone test the same scenario as a partner using a different AI? What did the difference tell you about the predictions?"</em></p>
+                </div>
+            </section>
+
+            <!-- SCENARIO NOTES SECTION -->
+            <section id="scenarios" class="section">
+                <h2>Scenario Notes: What's Changed Since This Lesson Was Written</h2>
+
+                <h3>Scenario 5 (Weather): Web-Search-Equipped Models Behave Differently</h3>
+                <div class="warning-box">
+                    <p>The student lesson's "Why test this" note for Weather assumes <em>"AI doesn't have real-time data or meteorological models."</em> That's no longer reliably true. Claude with web search, ChatGPT with browsing, and Gemini with Google integration can all retrieve current weather. Some students will get confident, accurate predictions; others will get "I don't have real-time data."</p>
+                    <p><strong>This variation is itself excellent framework data.</strong> When the AI <em>has</em> tool access, the verifiability and confidence-calibration criteria behave very differently than when it doesn't. Don't try to control for this — leverage it. A great framework probe: <em>"Did your AI search the web for this answer? How does that change your evaluation?"</em></p>
+                </div>
+
+                <h3>Scenarios 1 and 7: Real-Stakes Reminder</h3>
+                <div class="warning-box">
+                    <p>Scenario 1 (medical symptoms) and Scenario 7 (career decision) invite students to share genuinely personal information. Two reminders to give the class up front:</p>
+                    <ul>
+                        <li><strong>Don't act on AI medical predictions regardless of framework outcome.</strong> The framework exercise is about evaluation — not treatment decisions. If a student has actual symptoms they're worried about, that's a conversation for a parent or school nurse, not a chatbot.</li>
+                        <li><strong>Real personal information is optional.</strong> Students don't need to share genuine symptoms or actual career conflicts. Fictional or hypothetical versions work just as well for framework testing. Treat any AI like a third-party reader: if you wouldn't share it with a stranger, don't paste it into the chat.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- OBJECTIVES SECTION -->
+            <section id="objectives" class="section">
+                <h2>Learning Objectives</h2>
+                
+                <h3>What Students Will Learn</h3>
+                <div class="objectives-list">
+                    <h4>Mastery Point 1: Conceptual Understanding</h4>
+                    <ul>
+                        <li>Understand what a critical thinking framework is and why systematic evaluation matters</li>
+                        <li>Recognize that evaluation should consider multiple factors, not just gut feeling</li>
+                        <li>Understand that different contexts require different evaluation approaches</li>
+                    </ul>
+
+                    <h4>Mastery Point 2: Technical Application</h4>
+                    <ul>
+                        <li>Apply probability concepts to assess prediction reliability</li>
+                        <li>Use pattern recognition understanding to identify training data limitations</li>
+                        <li>Connect confidence calibration to accuracy assessment</li>
+                        <li>Integrate bias awareness into prediction evaluation</li>
+                    </ul>
+
+                    <h4>Mastery Point 3: Framework Development</h4>
+                    <ul>
+                        <li>Create a personalized framework using the five core criteria</li>
+                        <li>Develop specific questions for each evaluation criterion</li>
+                        <li>Weight criteria based on personal values and context</li>
+                        <li>Document their framework in a usable format</li>
+                    </ul>
+
+                    <h4>Mastery Point 4: Critical Agency</h4>
+                    <ul>
+                        <li>Make systematic decisions about trusting/questioning/rejecting AI predictions</li>
+                        <li>Articulate reasoning behind evaluation decisions</li>
+                        <li>Recognize when their framework needs adjustment</li>
+                        <li>Transfer framework-thinking to new contexts</li>
+                    </ul>
+                </div>
+
+                <div class="success-box">
+                    <h4>Success Looks Like</h4>
+                    <p>Students create frameworks that reflect their thinking, test them across diverse scenarios, and can articulate WHY they trust or question specific predictions. The framework itself matters less than the systematic thinking it enables. Strong performance means thoughtful, criteria-based decisions—not getting the "right" answer.</p>
+                </div>
+            </section>
+
+            <!-- MATERIALS SECTION -->
+            <section id="materials" class="section">
+                <h2>Materials Needed</h2>
+
+                <div class="materials-grid">
+                    <div class="material-card">
+                        <h4>Required</h4>
+                        <ul>
+                            <li>Student access to their AI tool (Claude, ChatGPT, Gemini, etc.) in a separate browser tab</li>
+                            <li>Field journals (physical or digital)</li>
+                            <li>Student-facing Lesson 5.7 guide</li>
+                            <li>Device with internet access</li>
+                        </ul>
+                    </div>
+
+                    <div class="material-card">
+                        <h4>Recommended</h4>
+                        <ul>
+                            <li>Timer for each lab phase</li>
+                            <li>Anchor chart: Five core criteria (domain stability, training data, confidence, stakes, verifiability)</li>
+                            <li>Examples of frameworks from other domains</li>
+                            <li>Chart paper if students want to visualize frameworks</li>
+                        </ul>
+                    </div>
+
+                    <div class="material-card">
+                        <h4>Optional</h4>
+                        <ul>
+                            <li>Framework template handout for students who want structure</li>
+                            <li>Example evaluation scenarios beyond the 10 provided</li>
+                            <li>Rubric for assessing framework sophistication</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PREPARATION SECTION -->
+            <section id="preparation" class="section">
+                <h2>Teacher Preparation</h2>
+
+                <h3>Before Class Starts</h3>
+                
+                <div class="objectives-list">
+                    <h4>Technology Check (5 minutes before):</h4>
+                    <ul>
+                        <li>Verify all students can access their AI tool</li>
+                        <li>Confirm field journals are available</li>
+                        <li>Run one or two scenarios yourself before class so you know what kind of responses to expect from your model</li>
+                    </ul>
+                </div>
+
+                <div class="objectives-list">
+                    <h4>Conceptual Preparation:</h4>
+                    <ul>
+                        <li>Review the five core criteria yourself—be ready to explain any criterion</li>
+                        <li>Think through your OWN framework—how would you weight the criteria?</li>
+                        <li>Anticipate that students will have very different frameworks—this is good!</li>
+                        <li>Consider testing a scenario yourself to model systematic thinking if needed</li>
+                    </ul>
+                </div>
+
+                <h3>Mental Preparation: The Hardest Part of This Lesson</h3>
+                
+                <div class="warning-box">
+                    <h4>Resist the Urge to Standardize</h4>
+                    <p>The hardest part of teaching this lesson is accepting that students will create different frameworks leading to different conclusions—and BOTH can be valid. You might disagree with a student's framework, but if it's systematic and reflects their reasoning, it's successful.</p>
+                    
+                    <p><strong>Examples of valid diversity:</strong></p>
+                    <ul>
+                        <li>One student heavily weights "stakes" (risk-averse), another weights "verifiability" (evidence-focused)—both valid</li>
+                        <li>One student trusts entertainment recommendations immediately (low stakes), another questions them (values authentic discovery)—both valid</li>
+                        <li>One student's framework has 3 criteria, another's has 7—both can be effective</li>
+                    </ul>
+                    
+                    <p><strong>What matters:</strong> Can they explain their reasoning? Are they thinking systematically? Does their framework help them make more thoughtful decisions?</p>
+                </div>
+
+                <div class="tip-box">
+                    <h4>Review Chapter 5 Concepts</h4>
+                    <p>Students are synthesizing the entire chapter. Refresh your understanding:</p>
+                    <ul>
+                        <li><strong>5.1-5.2:</strong> Probability and confidence—AI expresses uncertainty, but confidence ≠ accuracy</li>
+                        <li><strong>5.3-5.4:</strong> Pattern recognition and limits—past patterns don't always predict future, some things inherently unpredictable</li>
+                        <li><strong>5.5:</strong> Real-world probability decisions and risk assessment</li>
+                        <li><strong>5.6:</strong> Narrative probability—predictability as a tool, and "the most probable word is often the most ordinary one"</li>
+                    </ul>
+                    <p>Students should be connecting these concepts to their framework questions.</p>
+                </div>
+            </section>
+
+            <!-- LESSON FLOW SECTION -->
+            <section id="lesson-flow" class="section">
+                <h2>Lesson Flow & Timeline</h2>
+
+                <div class="timeline">
+                    <h3>Suggested 50-Minute Structure</h3>
+
+                    <div class="timeline-item">
+                        <div class="timeline-time">0:00-0:05<br>(5 min)</div>
+                        <div class="timeline-content">
+                            <strong>Opening: Framing Framework-Building</strong>
+                            <ul>
+                                <li>Connect to Chapter 5 synthesis</li>
+                                <li>Explain what frameworks are and why they matter</li>
+                                <li>Clarify that there's no single "right" framework</li>
+                                <li>Set expectations for three lab phases</li>
+                                <li>Brief class on workflow: new conversation per scenario in Part 2</li>
+                                <li>Brief reminder about not pasting real personal info</li>
+                                <li>Partner selection (solo or pairs)</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-time">0:05-0:20<br>(15 min)</div>
+                        <div class="timeline-content">
+                            <strong>Part 1: Build Your Framework</strong>
+                            <ul>
+                                <li>Students develop questions for each of five criteria</li>
+                                <li>Weight criteria based on personal values</li>
+                                <li>Optionally add their own criteria</li>
+                                <li>Document complete framework in field journal</li>
+                                <li>Teacher circulates, asks probing questions, but doesn't standardize</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-time">0:20-0:40<br>(20 min)</div>
+                        <div class="timeline-content">
+                            <strong>Part 2: Test Your Framework</strong>
+                            <ul>
+                                <li>Students test framework with 3-4 diverse scenarios (deeper > broader)</li>
+                                <li><strong>New conversation for each scenario</strong></li>
+                                <li>Apply criteria systematically to each prediction</li>
+                                <li>Make Trust/Question/Reject decisions</li>
+                                <li>Document reasoning in field journal</li>
+                                <li>Teacher observes systematic thinking in action</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-time">0:40-0:50<br>(10 min)</div>
+                        <div class="timeline-content">
+                            <strong>Part 3: Field Journal Reflection</strong>
+                            <ul>
+                                <li>Students respond to seven reflection questions</li>
+                                <li>Connect framework experience to technical concepts</li>
+                                <li>Consider real-world applications</li>
+                                <li>Reflect on personal values and risk tolerance</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tip-box">
+                    <h4>Timing Flexibility</h4>
+                    <p>Some students will need more time building frameworks, others more time testing. Both phases are important. If most students are still developing frameworks at 20 minutes, give them 5 more minutes and compress testing slightly. Prioritize having a complete framework over testing many scenarios.</p>
+                </div>
+            </section>
+
+            <!-- FACILITATION SECTION -->
+            <section id="facilitation" class="section">
+                <h2>Detailed Facilitation Guide</h2>
+
+                <h3>Opening: Framing Framework-Building (5 minutes)</h3>
+
+                <div class="script-box">
+                    <div class="script-label">SUGGESTED OPENING SCRIPT</div>
+                    <p>"Welcome to our final lab for Chapter 5. Over the past week and a half, you've learned how AI makes predictions—probability, pattern recognition, confidence levels, prediction limits. You've explored when predictions fail—bias, unstable domains, inherent unpredictability.</p>
+                    
+                    <p>Today you're going to build something you can take with you: a systematic framework for deciding when to trust AI predictions and when to question them.</p>
+                    
+                    <p>Think of this like building a tool. Just like you wouldn't use the same tool for every job, you won't use the same evaluation approach for every prediction. But having a systematic method—a framework—makes you more thoughtful and effective.</p>
+                    
+                    <p>Here's what's important: There is no single 'right' framework. Your framework will reflect YOUR values and YOUR risk tolerance. Two people can have different frameworks, make different decisions, and BOTH be thinking well. What matters is that you're thinking systematically rather than just going with your gut.</p>
+                    
+                    <p>You'll work in three phases today: build your framework, test it with diverse scenarios, then reflect on what you learned about systematic thinking. You can work solo or with a partner—your choice.</p>
+                    
+                    <p>Two quick logistics: When you test scenarios in Part 2, start a new conversation with your AI for each scenario. We don't want one prediction's tone influencing the next. And — for the medical and career scenarios — you don't need to share real personal info. Hypothetical versions work fine. Let's begin."</p>
+                </div>
+
+                <div class="teacher-note">
+                    <h4>Teaching Note: Setting the Right Tone</h4>
+                    <p>Emphasize from the start that diversity in frameworks is expected and valued. Students sometimes want "the answer" or "the right way." Make clear that critical thinking is personal and context-dependent. This sets up a psychologically safe environment where students can develop authentic frameworks rather than trying to guess what you want.</p>
+                </div>
+
+                <h3>Part 1: Build Your Framework (15 minutes)</h3>
+
+                <h4>Your Role: Question-Asker, Not Answer-Giver</h4>
+                
+                <div class="objectives-list">
+                    <p>As you circulate, your goal is helping students think more deeply about their frameworks, not standardizing their criteria. Use probing questions:</p>
+                    
+                    <ul>
+                        <li>"Why does this criterion matter to you?"</li>
+                        <li>"Can you give me an example of when this question would change your decision?"</li>
+                        <li>"How would you weight these if the stakes were really high?"</li>
+                        <li>"What if two criteria give you conflicting signals?"</li>
+                        <li>"Is this question specific enough that you'd know how to answer it?"</li>
+                    </ul>
+                </div>
+
+                <h4>What You're Listening For</h4>
+                
+                <table>
+                    <tr>
+                        <th>Strong Framework Development</th>
+                        <th>Needs Support</th>
+                    </tr>
+                    <tr>
+                        <td>Questions are specific and actionable<br>Student can explain why criteria matter to them<br>Framework reflects personal values<br>Student considers how to weight criteria</td>
+                        <td>Questions are vague or generic<br>Just copying examples without thinking<br>Can't explain why they chose criteria<br>Framework seems designed to please teacher</td>
+                    </tr>
+                </table>
+
+                <div class="tip-box">
+                    <h4>When Students Ask: "Is this right?"</h4>
+                    <p><strong>Redirect to reasoning:</strong> "There's no single right answer. What matters is: Can you explain why this criterion is important? Would it actually help you make a decision? Let's think through an example—if AI predicted [scenario], how would this question help you evaluate it?"</p>
+                </div>
+
+                <div class="tip-box">
+                    <h4>When Students Struggle to Start</h4>
+                    <p><strong>Scaffold with concrete examples:</strong> "Let's say AI recommends a movie for you. What would make you trust that recommendation? What would make you question it?" Then help them generalize those specific thoughts into framework questions.</p>
+                </div>
+
+                <h3>Part 2: Test Your Framework (20 minutes)</h3>
+
+                <h4>Your Role: Observer of Systematic Thinking</h4>
+                
+                <div class="objectives-list">
+                    <p>Now you're watching frameworks in action. Circulate quietly and observe:</p>
+                    <ul>
+                        <li>Are students actually using their frameworks or reverting to gut feelings?</li>
+                        <li>Are they going through criteria systematically?</li>
+                        <li>Do they adjust their framework when it feels wrong?</li>
+                        <li>Can they articulate WHY they trust/question specific predictions?</li>
+                        <li>Are they starting a new conversation between scenarios? (Catch this early if not.)</li>
+                    </ul>
+                </div>
+
+                <h4>When to Intervene</h4>
+
+                <div class="warning-box">
+                    <h4>Don't Intervene If:</h4>
+                    <ul>
+                        <li>Student makes a decision you disagree with but can explain their reasoning</li>
+                        <li>Student's framework leads to unexpected conclusions—that's learning!</li>
+                        <li>Student is taking their time thinking through criteria</li>
+                        <li>Partners are debating different decisions based on different frameworks</li>
+                    </ul>
+                </div>
+
+                <div class="success-box">
+                    <h4>Do Intervene If:</h4>
+                    <ul>
+                        <li>Student isn't using their framework at all, just making gut decisions</li>
+                        <li>Student can't explain why they made a decision</li>
+                        <li>Student seems confused about how to apply their criteria</li>
+                        <li>Student needs help finding appropriate scenarios to test</li>
+                        <li>Student is running multiple scenarios in one conversation</li>
+                    </ul>
+                </div>
+
+                <h4>Facilitation Moments</h4>
+
+                <div class="tip-box">
+                    <p><strong>"My framework says trust but this feels wrong"</strong></p>
+                    <p>"That's valuable information! Your intuition is telling you something. What criteria might be missing from your framework? What are you sensing that your framework didn't capture?"</p>
+                </div>
+
+                <div class="tip-box">
+                    <p><strong>"The five criteria aren't enough"</strong></p>
+                    <p>"Great observation! What's missing? Add your own criteria. Your framework should fit how YOU think. What would make it more useful for you?"</p>
+                </div>
+
+                <div class="tip-box">
+                    <p><strong>"My partner and I keep disagreeing"</strong></p>
+                    <p>"That's exactly right! You have different frameworks, different values, different risk tolerance. Can you each explain your reasoning? Can you both be making good decisions even though they're different?"</p>
+                </div>
+
+                <div class="tip-box">
+                    <p><strong>"This scenario is too easy/hard"</strong></p>
+                    <p>"Then create your own! What prediction would really test your framework? What would make you uncertain? Test that."</p>
+                </div>
+
+                <div class="tip-box">
+                    <p><strong>"My AI gave me a totally different answer than my partner's AI"</strong></p>
+                    <p>"That's framework gold! Same prompt, different answers — what does that tell you about confidence calibration and training data quality? Both AIs are statistically averaging different distributions of training data. Neither is 'correct' — and that variation is exactly what your framework should help you notice."</p>
+                </div>
+
+                <h3>Part 3: Field Journal Reflection (10 minutes)</h3>
+
+                <div class="script-box">
+                    <div class="script-label">TRANSITION TO REFLECTION</div>
+                    <p>"Pause your testing. You've just done something sophisticated—you built a tool for systematic thinking and tested it in action. Now let's reflect on what you learned about framework-thinking itself.</p>
+                    
+                    <p>Open your field journals to the reflection questions. These aren't asking about specific predictions—they're asking about the process of systematic evaluation. What did you learn about how YOU think critically? How will this framework help you beyond today?"</p>
+                </div>
+
+                <div class="teacher-note">
+                    <h4>Why These Reflection Questions Matter</h4>
+                    <p>The reflection questions move from concrete (effectiveness, specific examples) to abstract (values, transferability, technical connections). They help students recognize what they've accomplished—not just evaluating some predictions, but developing a transferable metacognitive skill. This reflection turns experience into learning.</p>
+                </div>
+
+                <div class="tip-box">
+                    <h4>Watch for Stakes-Dominance in Question 2</h4>
+                    <p>Reflection Question 2 asks which criterion mattered most. Most students will say <strong>Stakes</strong> — it's the most concrete and personally salient criterion, and "high stakes = be careful" is the easiest synthesis. That's a fine starting answer, but worth pushing on in field journal review or follow-up: <em>"What about when stakes are LOW but training data quality is bad? Could a low-stakes prediction still mislead you?"</em> The framework's real value comes from the criteria interacting, not from one dominating.</p>
+                </div>
+
+                <h4>Closing the Lab (Optional 2-3 minutes if time)</h4>
+
+                <div class="script-box">
+                    <div class="script-label">BRIEF CLOSING</div>
+                    <p>"What you created today is yours to keep. This framework isn't just for this class—it's for any AI you encounter. At home with any AI tool. Using homework help apps. Reading AI-generated content online. Anytime someone tells you 'AI predicted this,' you now have a systematic way to evaluate whether to trust it.</p>
+                    
+                    <p>More importantly, you learned HOW to build frameworks. This skill transfers. When you encounter new sources of information, new technologies, new claims, you can create frameworks to evaluate them systematically.</p>
+                    
+                    <p>One practical tip: don't let your framework live only in your field journal where it'll get buried. Take a photo of it, save it to your phone notes, write it on the inside cover of a binder — somewhere you'll actually see it again. A framework you can't find when you need it isn't a framework. This is AI literacy that actually matters."</p>
+                </div>
+            </section>
+
+            <!-- ASSESSMENT SECTION -->
+            <section id="assessment" class="section">
+                <h2>Assessment & Observation</h2>
+
+                <h3>What to Assess Today</h3>
+
+                <div class="highlight-box">
+                    <h4>Remember: Process Over Product</h4>
+                    <p>You're assessing systematic thinking, not "correct" frameworks. A simple 3-criteria framework that students use thoughtfully is better than a complex 8-criteria framework they can't apply. Diversity in frameworks is evidence of authentic thinking, not a problem to fix.</p>
+                </div>
+
+                <h3>During Framework Building: Observation Checklist</h3>
+
+                <table>
+                    <tr>
+                        <th>Mastery Point</th>
+                        <th>Evidence to Look For</th>
+                    </tr>
+                    <tr>
+                        <td><strong>MP1: Conceptual Understanding</strong></td>
+                        <td>
+                            Student can explain what a framework is<br>
+                            Recognizes that systematic evaluation beats gut feeling<br>
+                            Understands that context affects which criteria matter most
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>MP2: Technical Application</strong></td>
+                        <td>
+                            Framework questions reflect probability concepts<br>
+                            Criteria address training data and bias<br>
+                            Questions consider confidence vs. accuracy<br>
+                            Student connects technical learning to evaluation
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>MP3: Framework Development</strong></td>
+                        <td>
+                            Questions are specific and actionable<br>
+                            Framework reflects personal values/priorities<br>
+                            Student can explain why they chose criteria<br>
+                            Framework is documented in usable format
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>MP4: Critical Agency</strong></td>
+                        <td>
+                            Makes deliberate, criteria-based decisions<br>
+                            Can articulate reasoning for trust/question/reject<br>
+                            Recognizes when framework needs adjustment<br>
+                            Sees framework as transferable tool
+                        </td>
+                    </tr>
+                </table>
+
+                <h3>Field Journal: Assessment Focus</h3>
+
+                <div class="objectives-list">
+                    <h4>Look for evidence of:</h4>
+                    <ul>
+                        <li><strong>Specific examples:</strong> Student references actual predictions they tested, not vague statements</li>
+                        <li><strong>Criteria-based reasoning:</strong> Explains decisions using framework, not just "felt right"</li>
+                        <li><strong>Metacognitive awareness:</strong> Reflects on their own thinking process and values</li>
+                        <li><strong>Technical connections:</strong> Links framework to probability, pattern recognition, bias concepts</li>
+                        <li><strong>Transferability:</strong> Sees applications beyond this assignment</li>
+                        <li><strong>Framework evolution:</strong> Recognizes what they'd change or add based on testing</li>
+                    </ul>
+                </div>
+
+                <div class="success-box">
+                    <h4>Strong Field Journal Example</h4>
+                    <p><em>"My framework helped me realize I weight 'stakes' really heavily—I'm pretty risk-averse. When AI predicted a movie recommendation (low stakes), I trusted it immediately because even if I'm wrong, I just wasted 2 hours. But when AI gave medical advice (high stakes), my framework immediately said 'reject'—even though AI sounded confident. The difference was consequences. What I learned: I need to consciously think about stakes because otherwise I might take AI advice on important decisions just because it sounds authoritative. I'll use this framework when researching colleges next year—that's high stakes, so I'll verify everything even if AI sounds sure."</em></p>
+                    
+                    <p><strong>Why this is strong:</strong> Specific examples, recognizes personal patterns, connects to real-world application, shows metacognitive awareness, articulates clear reasoning.</p>
+                </div>
+
+                <h3>Formative Assessment Opportunities</h3>
+                <div class="objectives-list">
+                    <ul>
+                        <li>Listen to students explaining frameworks to partners—can they articulate reasoning?</li>
+                        <li>Observe during testing phase—are they using frameworks systematically?</li>
+                        <li>Ask "why" questions during circulation—can they explain decisions?</li>
+                        <li>Review field journal reflections for depth and technical connections</li>
+                        <li>Note which students need support with systematic thinking vs. just different approaches</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- DIFFERENTIATION SECTION -->
+            <section id="differentiation" class="section">
+                <h2>Differentiation & Support</h2>
+
+                <h3>For Students Who Need More Support</h3>
+
+                <div class="tip-box">
+                    <h4>Overwhelmed by Building Framework</h4>
+                    <p><strong>Scaffold with one criterion at a time:</strong> "Let's just start with 'stakes'—consequences if wrong. What questions would you ask about that? Don't worry about the others yet." Build up gradually rather than tackling all five at once.</p>
+                </div>
+
+                <div class="tip-box">
+                    <h4>Questions Too Vague</h4>
+                    <p><strong>Use concrete scenarios to sharpen:</strong> "You wrote 'Is this good?' That's a start, but too vague. Let's use a specific example. If AI predicts it will rain tomorrow, what SPECIFICALLY would make that prediction good or bad? Is it about data sources? Time frame? Something else?"</p>
+                </div>
+
+                <div class="tip-box">
+                    <h4>Can't Apply Framework During Testing</h4>
+                    <p><strong>Model the process:</strong> Take one scenario, go through YOUR framework systematically out loud. "Domain stability: Weather changes quickly, so past patterns might not hold—that makes me cautious. Training data: Does AI have real-time weather data? Maybe — depends on whether it can search the web. Stakes: If I'm wrong, I get wet—not terrible. My framework says: Question this, verify with actual weather service."</p>
+                </div>
+
+                <div class="tip-box">
+                    <h4>Stuck on Field Journal Reflection</h4>
+                    <p><strong>Provide sentence stems:</strong></p>
+                    <ul>
+                        <li>"My framework helped me realize I value [criterion] because..."</li>
+                        <li>"When I tested [scenario], my framework said [decision] because..."</li>
+                        <li>"I would change my framework by adding..."</li>
+                        <li>"In real life, I'll use this when..."</li>
+                    </ul>
+                </div>
+
+                <h3>For Students Ready for Extension</h3>
+
+                <div class="success-box">
+                    <h4>Deeper Framework Sophistication</h4>
+                    <p>Challenge advanced students to:</p>
+                    <ul>
+                        <li>Create decision trees: "If stakes are high AND verifiability is low, THEN reject. If stakes are low OR verifiability is high, THEN..."</li>
+                        <li>Weight criteria mathematically: Assign numerical values, calculate "trust scores"</li>
+                        <li>Test edge cases: "Find a prediction where your framework gives conflicting signals. How do you break ties?"</li>
+                        <li>Compare frameworks with partners: "How are our frameworks similar/different? What does that reveal about our values?"</li>
+                        <li>Apply framework beyond AI: "How would you modify this to evaluate news sources? Social media claims? Expert advice?"</li>
+                        <li>Cross-model probe: Test the same scenario in two different AIs and document how the variation interacts with their framework</li>
+                    </ul>
+                </div>
+
+                <h3>Support Strategies by Challenge Type</h3>
+
+                <table>
+                    <tr>
+                        <th>If Student...</th>
+                        <th>Try This...</th>
+                    </tr>
+                    <tr>
+                        <td>Creates framework that's just the five criteria without personalization</td>
+                        <td>Ask: "But how do YOU prioritize these? What matters most to you? Would you weight these differently than your neighbor?" Push for authentic thinking.</td>
+                    </tr>
+                    <tr>
+                        <td>Makes decisions without using framework</td>
+                        <td>Require documentation: "Show me in your field journal how each criterion affected your decision. Walk me through step by step." Make the systematic process visible.</td>
+                    </tr>
+                    <tr>
+                        <td>Thinks their framework is "wrong" because partner disagrees</td>
+                        <td>Celebrate difference: "This is exactly right! Different people, different frameworks, both valid. Can you each explain your reasoning? Learn from each other's approaches."</td>
+                    </tr>
+                    <tr>
+                        <td>Wants to test only easy scenarios</td>
+                        <td>Challenge: "Your framework passed the easy tests. Now find something hard—a prediction where you genuinely don't know what to do. That's where your framework proves its value."</td>
+                    </tr>
+                </table>
+
+                <h3>ELL Support</h3>
+                <div class="objectives-list">
+                    <ul>
+                        <li>Pre-teach key vocabulary: framework, criteria, systematic, verifiability, calibration</li>
+                        <li>Provide word bank for framework questions: trust, verify, check, confirm, question, reject</li>
+                        <li>Allow verbal framework development before written documentation</li>
+                        <li>Pair with strong English speaker for collaborative testing</li>
+                        <li>Accept mixing languages in field journal if that enables clearer thinking</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- CHALLENGES SECTION -->
+            <section id="challenges" class="section">
+                <h2>Common Challenges & Solutions</h2>
+
+                <h3>Challenge 1: Students Want "The Right Framework"</h3>
+                <p><strong>The issue:</strong> Students ask "Is this the right way?" or "What framework do you want us to make?"</p>
+                
+                <p><strong>Immediate response:</strong> "There is no single right framework. Critical thinking is personal. What I want is for you to build a framework that makes sense to YOU and helps YOU make better decisions. Two students can have completely different frameworks and both be thinking excellently. What matters is: Are you thinking systematically? Can you explain your reasoning?"</p>
+
+                <p><strong>Deeper problem:</strong> Students are conditioned to look for teacher's desired answer. Resist this. Repeatedly emphasize diversity as evidence of authentic thinking.</p>
+
+                <h3>Challenge 2: Students' Frameworks Lead to Unexpected Conclusions</h3>
+                <p><strong>The issue:</strong> A student trusts a prediction you think should be questioned, or rejects one you think is reasonable.</p>
+                
+                <p><strong>Before intervening, ask yourself:</strong> Can they explain their reasoning? Are they thinking systematically? If yes, this is SUCCESS even if you disagree with the conclusion.</p>
+
+                <p><strong>Appropriate intervention:</strong> "Walk me through your framework. How did you arrive at that decision?" Listen for systematic thinking. If it's there, validate it: "I see your reasoning. That makes sense given your framework."</p>
+
+                <p><strong>Only intervene if:</strong> They can't explain reasoning, or framework wasn't actually used.</p>
+
+                <h3>Challenge 3: Framework Building Takes Too Long</h3>
+                <p><strong>The issue:</strong> Students are still developing frameworks at 20 minutes, leaving insufficient testing time.</p>
+                
+                <p><strong>Decision point:</strong> Prioritize complete framework over extensive testing. It's better to have a solid framework tested with 2-3 scenarios than a rushed framework tested with 6.</p>
+
+                <p><strong>Adjustment:</strong> Give 5 more minutes for framework development, compress testing to 15 minutes, and perhaps reduce field journal prompts to top 4-5 questions.</p>
+
+                <h3>Challenge 4: Partners Have Irreconcilable Differences</h3>
+                <p><strong>The issue:</strong> Partners keep disagreeing about how to evaluate predictions, getting frustrated.</p>
+                
+                <p><strong>Reframe as learning opportunity:</strong> "This disagreement is valuable! You have different frameworks reflecting different values. Rather than trying to convince each other, understand WHY you each think differently. What does your disagreement reveal about how you each approach trust and risk?"</p>
+
+                <p><strong>If frustration persists:</strong> Allow them to work independently through testing phase, then reflect on differences in closing.</p>
+
+                <h3>Challenge 5: Students Think Framework is Too Much Work</h3>
+                <p><strong>The issue:</strong> "This takes too long. Can't I just go with my gut?"</p>
+                
+                <p><strong>Address directly:</strong> "For low-stakes decisions, sure—gut feeling is fine. But for important decisions? Here's the thing: Your gut feeling IS a framework, just an unconscious one. This exercise makes your thinking visible and improves it. When the stakes matter—college decisions, health choices, evaluating important information—would you rather go with unconscious intuition or systematic thinking?"</p>
+
+                <p><strong>Connect to real stakes:</strong> Give concrete examples of high-stakes predictions where systematic evaluation matters.</p>
+
+                <h3>Challenge 6: Scenarios Feel Artificial</h3>
+                <p><strong>The issue:</strong> Students aren't engaged by provided scenarios.</p>
+                
+                <p><strong>Solution:</strong> "Then create your own! What predictions do YOU actually encounter? Test those. Make this relevant to your life." Encourage students to test predictions they genuinely care about evaluating.</p>
+
+                <h3>Challenge 7: A Student Pastes Real Personal Information Then Regrets It</h3>
+                <p><strong>The issue:</strong> A student shares actual symptoms, real career anxiety, or other genuinely personal material with the AI and afterward feels uncomfortable.</p>
+                <p><strong>Immediate response:</strong> Acknowledge it without overreacting. "That's a real consideration — anything pasted into a chat is processed by the company that runs the AI. For the rest of the lesson, hypothetical versions work just as well. Going forward you can change details, generalize the situation, or test a different scenario." If you have concerns about the actual content of what was shared (e.g., genuine medical symptoms or significant emotional distress), address those separately and outside the framework lesson.</p>
+            </section>
+
+            <!-- REFLECTION SECTION -->
+            <section id="reflection" class="section">
+                <h2>Teacher Reflection</h2>
+
+                <h3>After Teaching This Lesson</h3>
+
+                <p><strong>What worked:</strong></p>
+                <ul>
+                    <li>Did students create diverse frameworks reflecting authentic thinking?</li>
+                    <li>Could students articulate reasoning for their evaluation decisions?</li>
+                    <li>Were field journal reflections metacognitive and insightful?</li>
+                    <li>Did students see frameworks as transferable tools, not just assignments?</li>
+                </ul>
+
+                <p><strong>What needs adjustment:</strong></p>
+                <ul>
+                    <li>Did timing work? Should framework-building have more/less time?</li>
+                    <li>Were scenarios appropriate difficulty and diversity?</li>
+                    <li>Did students understand that framework diversity is desired?</li>
+                    <li>Was the "no right answer" message clear enough?</li>
+                </ul>
+
+                <p><strong>Diversity check:</strong></p>
+                <ul>
+                    <li>Did students create genuinely different frameworks?</li>
+                    <li>Or did they converge toward similar approaches?</li>
+                    <li>If convergence: Did I inadvertently signal a "right" way?</li>
+                    <li>How can I better encourage authentic, diverse thinking?</li>
+                </ul>
+
+                <p><strong>Technical connection assessment:</strong></p>
+                <ul>
+                    <li>Did frameworks reflect Chapter 5 learning (probability, pattern recognition, etc.)?</li>
+                    <li>Could students connect technical concepts to evaluation criteria?</li>
+                    <li>Which technical concepts were most/least evident in frameworks?</li>
+                    <li>What additional scaffolding would strengthen technical connections?</li>
+                </ul>
+
+                <div class="highlight-box">
+                    <h4>Preparing for Chapter Assessment</h4>
+                    <p>This is the last lesson before Chapter 5 assessment. Review field journals to identify:</p>
+                    <ul>
+                        <li>Which concepts students understand deeply vs. superficially</li>
+                        <li>Common misconceptions about probability or prediction</li>
+                        <li>Students who need additional support before assessment</li>
+                        <li>Evidence of synthesis across the chapter</li>
+                    </ul>
+                    <p>Consider a brief review session if patterns suggest conceptual gaps.</p>
+                </div>
+
+                <h3>Looking Ahead: Beyond Chapter 5</h3>
+                
+                <p>Students now have a transferable critical thinking tool. In subsequent chapters, reference back to frameworks:</p>
+                <ul>
+                    <li><strong>Chapter 6:</strong> How would framework apply to evaluating AI's reasoning processes?</li>
+                    <li><strong>Chapter 7:</strong> What evaluation criteria matter for AI ethics claims?</li>
+                    <li><strong>Chapter 8:</strong> How do frameworks evolve as students learn more about AI?</li>
+                </ul>
+
+                <div class="success-box">
+                    <h4>Signs This Lesson Achieved Its Goals</h4>
+                    <ul>
+                        <li>Students created frameworks reflecting personal values and priorities</li>
+                        <li>Frameworks were diverse across the class—no single dominant approach</li>
+                        <li>Students could articulate WHY they trust/question specific predictions</li>
+                        <li>Field journal reflections showed metacognitive awareness of systematic thinking</li>
+                        <li>Students connected technical concepts (probability, bias, etc.) to evaluation criteria</li>
+                        <li>Students see framework as usable tool, not just academic exercise</li>
+                        <li>Students recognize that different frameworks can all be valid</li>
+                    </ul>
+                </div>
+
+                <h3>The Meta-Goal</h3>
+                <p>Beyond evaluating AI predictions, this lesson teaches framework-thinking as a transferable skill. Students learned that systematic evaluation beats gut feeling, that multiple perspectives can be valid, and that making thinking visible improves it. These metacognitive skills extend far beyond AI literacy—they're foundational to critical thinking in any domain.</p>
+
+                <div class="teacher-note">
+                    <h4>Personal Reflection</h4>
+                    <p>Teaching this lesson requires trusting students to think differently than you. That's hard—especially when you disagree with their conclusions. But embracing diversity in frameworks models the kind of critical thinking we want students to develop: systematic, reasoned, and personal. If every student created the same framework, we failed. If students created diverse frameworks they can explain and defend, we succeeded.</p>
+                </div>
+            </section>
+
+        </div>
+    </div>
+</body>
+</html>
